@@ -1,25 +1,25 @@
 class Dotquad < Formula
   desc "IP lookup, DNS, WHOIS and domain checks from the terminal, using the Dotquad API."
   homepage "https://dotquad.app"
-  version "0.25.0"
+  version "0.26.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/dotquad/cli/releases/download/v0.25.0/dotquad-aarch64-apple-darwin.tar.xz"
-      sha256 "fff936b5424afe37c3660684c1b7d5eb8c81d7003410c1e70764356694011fca"
+      url "https://github.com/dotquad/cli/releases/download/v0.26.0/dotquad-aarch64-apple-darwin.tar.xz"
+      sha256 "40fe6c25e6644d245dbd2d2d38f4d496ae29f9336a32c60bfde2f3cc8ce9dcaf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dotquad/cli/releases/download/v0.25.0/dotquad-x86_64-apple-darwin.tar.xz"
-      sha256 "ee3f9615cb6d412aa0e8041094963fbd6211a774d0271a0792abebd314436f3a"
+      url "https://github.com/dotquad/cli/releases/download/v0.26.0/dotquad-x86_64-apple-darwin.tar.xz"
+      sha256 "895effeff6766074391fb5af9d926d814d964922a5dca4d4a806d2841078360f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/dotquad/cli/releases/download/v0.25.0/dotquad-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "9786c48f27bdc566234a51582095e83fc4feb039bba38737c1e2cac692493941"
+      url "https://github.com/dotquad/cli/releases/download/v0.26.0/dotquad-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e001deb37166f821f6103be55fe438ac47c35d87b5ecf1e80e5a8a7a87059202"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dotquad/cli/releases/download/v0.25.0/dotquad-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "2170062223cb7707748327022ad415fe2b3b985e3b10145050b08ef8ee5f8409"
+      url "https://github.com/dotquad/cli/releases/download/v0.26.0/dotquad-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a99dcea1dfa26d69a9f074b044348dee34c44e79930770035c832adbd0142167"
     end
   end
   license "MIT"
